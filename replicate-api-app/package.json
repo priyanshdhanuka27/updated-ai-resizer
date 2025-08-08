@@ -1,0 +1,23 @@
+{
+  "name": "replicate-api-app",
+  "version": "1.0.0",
+  "description": "A project to interact with Replicate APIs for Flux Kontext Max and Recraft Crisp Upscale.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^0.21.1"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.3",
+    "@types/node": "^16.7.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/replicate-api-app.git"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
